@@ -85,6 +85,10 @@ img{max-width:100%;display:block}h1,h2,h3,p{margin:0}button,input,select{font:in
 .emb__ring::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed color-mix(in srgb,var(--c) 35%,transparent);transform:rotate(var(--rot,0deg))}
 .card:hover .emb__ring{transform:scale(1.05)}
 .emb__ring img{width:72px;height:72px;object-fit:contain}
+.emb__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform 600ms var(--ease)}
+.card:hover .emb__img{transform:scale(1.05)}
+.emb--photo::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(0,58,99,.10) 0%,transparent 40%,rgba(0,58,99,.35) 100%)}
+.emb__logo{position:absolute;inset-inline-start:12px;bottom:12px;z-index:1;width:40px;height:40px;border-radius:12px;background:#fff;padding:4px;box-shadow:0 6px 14px rgba(16,36,62,.18);object-fit:contain}
 .emb__ring .fb{font-weight:800;color:var(--c);font-size:.95rem}
 .emb__cat{position:absolute;inset-inline-end:14px;bottom:12px;z-index:1;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(16,36,62,.18)}
 .emb__no{position:absolute;inset-inline-end:14px;top:12px;z-index:1;font-weight:800;font-size:.8rem;color:var(--c);background:rgba(255,255,255,.9);border-radius:999px;padding:2px 10px}
@@ -205,7 +209,7 @@ mark{background:#FFF1B8;color:inherit;border-radius:3px}
       <div class="flogos"><img src="unrwa.png" alt="شعار الأونروا" loading="lazy"><img src="tamkeen.png" alt="شعار مبادرة تمكين" loading="lazy"></div>
       <div><strong>قناة إضاءات</strong><p>إحدى قنوات فريق تمكين – المواد الأساسية والممارسات اليومية، مساحة لتبادل الحكايات الصفية والخبرات والقضايا التربوية بين المعلمين.</p></div>
     </div>
-    <ul class="fmeta"><li>برنامج التعليم في الأونروا</li><li>مبادرة تمكين</li><li><a data-channel target="_blank" rel="noopener">قناة إضاءات على Microsoft Teams</a></li></ul>
+    <ul class="fmeta"><li>برنامج التعليم في الأونروا</li><li>مبادرة تمكين</li><li style="font-size:.8rem;color:var(--muted)">Visual in this file was generated with Microsoft Copilot.</li><li><a data-channel target="_blank" rel="noopener">قناة إضاءات على Microsoft Teams</a></li></ul>
   </div>
 </footer>
 <button class="fab" type="button" data-top aria-label="العودة إلى الأعلى"><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
@@ -582,6 +586,7 @@ const ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
 const lbl=n=>n==1?"منشور واحد":n==2?"منشوران":(n>=3&&n<=10)?`${ar(n)} منشورات`:`${ar(n)} منشورًا`;
 function hl(t,q){if(!q)return esc(t);let s="",m=[];for(let i=0;i<t.length;i++){for(const ch of (t[i]===" "?" ":norm(t[i]))){s+=ch;m.push(i)}}const nq=norm(q),a=s.indexOf(nq);if(a<0||!nq)return esc(t);const st=m[a],en=m[a+nq.length-1]+1;return esc(t.slice(0,st))+"<mark>"+esc(t.slice(st,en))+"</mark>"+esc(t.slice(en))}
 /* رقم ثابت لكل منشور حسب الأقدمية */
+POSTS.forEach((p,i)=>p.img="post_"+String(i+1).padStart(2,"0")+".jpg");
 [...POSTS].sort((a,b)=>a.iso.localeCompare(b.iso)).forEach((p,i)=>p.n=i+1);
 const S={cat:"all",q:"",sort:"new",view:"cards"};const VK="edaat-view";
 $$("[data-channel]").forEach(a=>a.href=CHANNEL);
@@ -594,7 +599,7 @@ Object.keys(CATS).filter(k=>POSTS.some(p=>p.cat===k)).forEach(k=>chip(k,k,CATS[k
 const sync=()=>$$(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.cat===S.cat));
 const ANG=[135,160,200,225,110,250];
 function emblem(p,c){const v=p.n%4,ang=ANG[p.n%ANG.length],rot=(p.n*37)%360;
-return `<div class="emb p${v}" style="--ang:${ang}deg;--rot:${rot}deg" aria-hidden="true"><span class="badge">${icon(c.icon)}${esc(p.cat)}</span><span class="emb__no">#${ar(p.n)}</span><span class="emb__ring"><img src="tamkeen.png" alt="" onerror="this.outerHTML='<span class=fb>تمكين</span>'"></span><span class="emb__cat">${icon(c.icon)}</span></div>`}
+return `<div class="emb emb--photo p${v}" style="--ang:${ang}deg;--rot:${rot}deg" aria-hidden="true"><img class="emb__img" src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()"><span class="badge">${icon(c.icon)}${esc(p.cat)}</span><span class="emb__no">#${ar(p.n)}</span><img class="emb__logo" src="tamkeen.png" alt="" onerror="this.remove()"><span class="emb__cat">${icon(c.icon)}</span></div>`}
 function card(p){const c=CATS[p.cat];return `<article class="card reveal" style="--c:${c.color};--tint:${c.tint}">${emblem(p,c)}
 <div class="card__body"><h3 class="card__title">${hl(p.title,S.q)}</h3>
 <div class="meta"><span class="avatar">${esc(p.author[0])}</span><span class="who"><strong>${hl(p.author,S.q)}</strong><time>${esc(p.date)}</time></span></div>
