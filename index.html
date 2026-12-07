@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إضاءات | فهرس منشورات القناة – تمكين</title>
+<meta name="description" content="فهرس منشورات قناة إضاءات ضمن فريق تمكين - المواد الأساسية والممارسات اليومية، برنامج التعليم في الأونروا.">
+<meta name="theme-color" content="#004B87">
+<link rel="icon" type="image/png" href="tamkeen.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--b9:#003A63;--b8:#004B87;--b7:#005A9C;--b6:#0066B3;--b5:#0072BC;--b05:#EAF4FB;--ink:#14243A;--ink2:#3A4A5E;--muted:#5B6878;--line:#E1E7EE;--line2:#EDF1F5;--canvas:#F5F7FA;--s1:0 1px 2px rgba(16,36,62,.06),0 1px 3px rgba(16,36,62,.05);--s3:0 6px 16px rgba(16,36,62,.08),0 18px 40px rgba(16,36,62,.10);--ease:cubic-bezier(.2,.7,.2,1);--t:220ms;--hh:64px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 16px)}
+body{margin:0;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;color:var(--ink);background:var(--canvas);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}h1,h2,h3,p{margin:0}button,input,select{font:inherit;color:inherit}
+.container{width:100%;max-width:1200px;margin-inline:auto;padding-inline:16px}
+[hidden]{display:none!important}.muted{color:var(--muted)}
+.sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid #0072BC;outline-offset:2px;border-radius:6px}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:100;background:var(--b8);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}.skip:focus{top:12px}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid transparent;background:transparent;font-weight:700;font-size:.92rem;text-decoration:none;cursor:pointer;white-space:nowrap;transition:all var(--t) var(--ease)}
+.btn--lg{min-height:50px;padding:0 22px;font-size:1rem;border-radius:12px}
+.btn--primary{background:var(--b5);color:#fff}.btn--primary:hover{background:var(--b6)}
+.btn--ghost{color:#fff;border-color:rgba(255,255,255,.55)}.btn--ghost:hover{background:rgba(255,255,255,.12)}
+.btn--soft{background:var(--canvas);color:var(--ink2);border-color:var(--line)}.btn--soft:hover{background:var(--b05);color:var(--b7)}
+.btn--teams{background:#0072BC;color:#fff;width:44px;padding:0}.btn--teams:hover{background:#005A9C}.btn--teams span{display:none}
+.btn--icon{width:44px;padding:0;color:var(--ink2);border-color:var(--line);background:#fff}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:all var(--t) var(--ease)}
+.topbar.is-scrolled{border-bottom-color:var(--line);box-shadow:0 4px 18px rgba(16,36,62,.06)}
+.topbar__in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:var(--hh)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
+.brand__logos{display:flex;align-items:center;gap:8px;flex:none}.brand__logos img{width:36px;height:36px;object-fit:contain}
+.brand__sep{width:1px;height:26px;background:var(--line)}
+.brand__text{display:flex;flex-direction:column;line-height:1.25}.brand__text strong{font-weight:800;color:var(--b8)}.brand__text small{font-size:.72rem;color:var(--muted);font-weight:600}
+.actions{display:flex;gap:8px}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1200px 400px at 85% -10%,rgba(255,255,255,.10),transparent 60%),linear-gradient(160deg,var(--b7),var(--b8) 55%,var(--b9));padding:24px 0 72px}
+.hero__in{position:relative;display:grid;gap:20px}
+.eyebrow{display:inline-flex;font-size:.8rem;font-weight:700;color:#CFE6F7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.hero h1{font-size:clamp(1.75rem,6vw,2.6rem);font-weight:800;line-height:1.2;margin-bottom:12px}
+.lead{font-size:clamp(1rem,2.6vw,1.15rem);color:#DCEBF6;max-width:620px;line-height:1.7}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.panel{display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 16px}
+.panel__logos{display:flex;gap:10px;flex:none}.panel__logos img{width:40px;height:40px;object-fit:contain;border-radius:10px;background:#fff;padding:3px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0;flex:1;text-align:center}
+.stat{display:flex;flex-direction:column-reverse}.stat dt{font-size:.78rem;color:#CFE2F1;font-weight:600}.stat dd{margin:0;font-size:1.4rem;font-weight:800;line-height:1.2}
+.deco{position:absolute;pointer-events:none}
+.d1{width:260px;height:260px;border-radius:50%;border:1px solid rgba(255,255,255,.08);top:-90px;left:-70px}
+.d2{width:140px;height:140px;border-radius:50%;border:1px dashed rgba(255,255,255,.10);bottom:40px;left:18%}
+.tw{position:relative;z-index:5;margin-top:-44px}
+.toolbar{display:grid;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:var(--s3)}
+.search{position:relative;display:flex;align-items:center}
+.search__ic{position:absolute;inset-inline-start:14px;color:var(--muted);pointer-events:none}
+.search input{width:100%;min-height:50px;padding:0 46px;border-radius:12px;border:1px solid var(--line);background:var(--canvas);font-size:1rem;outline:none}
+.search input:focus{background:#fff;border-color:var(--b5);box-shadow:0 0 0 3px rgba(0,120,200,.15)}
+.search input::-webkit-search-cancel-button{display:none}
+.clear{position:absolute;inset-inline-end:6px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.side{display:flex;gap:8px}
+.select{flex:1;min-width:0;display:flex;align-items:center;gap:8px;min-height:44px;padding-inline:12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink2)}
+.select select{appearance:none;-webkit-appearance:none;border:0;background:transparent;font-weight:700;font-size:.92rem;width:100%;min-height:42px;cursor:pointer;outline:none}
+.chips{display:flex;gap:8px;margin-top:14px;padding-bottom:4px;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{--c:var(--b6);--tint:var(--b05);display:inline-flex;align-items:center;gap:8px;flex:none;min-height:44px;padding:0 14px 0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);font-weight:700;font-size:.88rem;cursor:pointer;box-shadow:var(--s1);transition:all var(--t) var(--ease)}
+.chip__ic{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--c)}.chip__ic .ic{width:16px;height:16px}
+.chip__n{font-size:.75rem;color:var(--muted);background:var(--line2);border-radius:999px;padding:0 8px;min-width:24px;text-align:center}
+.chip:hover{border-color:var(--c);color:var(--c)}
+.chip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.chip[aria-pressed="true"] .chip__ic,.chip[aria-pressed="true"] .chip__n{background:rgba(255,255,255,.2);color:#fff}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 16px;margin-bottom:18px}
+.head h2{font-size:clamp(1.3rem,3.6vw,1.6rem);font-weight:800;color:var(--b8);line-height:1.4}
+.count{font-size:.9rem;font-weight:700;color:var(--ink2);background:#fff;border:1px solid var(--line);padding:4px 12px;border-radius:999px}
+.library{margin:28px auto 64px;outline:none}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+.card{--c:var(--b6);--tint:var(--b05);position:relative;display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--s1);transition:all var(--t) var(--ease)}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--s3)}
+/* ===== شارة تمكين المميزة لكل بطاقة ===== */
+.emb{position:relative;aspect-ratio:16/9;overflow:hidden;display:grid;place-items:center;background:linear-gradient(var(--ang,150deg),var(--tint) 0%,#fff 55%,var(--tint) 100%)}
+.emb::before{content:"";position:absolute;inset:0;opacity:.55}
+.p0::before{background-image:radial-gradient(color-mix(in srgb,var(--c) 22%,transparent) 1.4px,transparent 1.6px);background-size:16px 16px}
+.p1::before{background-image:linear-gradient(color-mix(in srgb,var(--c) 12%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--c) 12%,transparent) 1px,transparent 1px);background-size:22px 22px}
+.p2::before{background-image:repeating-radial-gradient(circle at 50% 50%,transparent 0 18px,color-mix(in srgb,var(--c) 12%,transparent) 18px 19px)}
+.p3::before{background-image:repeating-linear-gradient(135deg,transparent 0 12px,color-mix(in srgb,var(--c) 10%,transparent) 12px 13px)}
+.emb__ring{position:relative;z-index:1;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 14%,transparent),0 10px 26px rgba(16,36,62,.12);transition:transform 500ms var(--ease)}
+.emb__ring::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed color-mix(in srgb,var(--c) 35%,transparent);transform:rotate(var(--rot,0deg))}
+.card:hover .emb__ring{transform:scale(1.05)}
+.emb__ring img{width:72px;height:72px;object-fit:contain}
+.emb__ring .fb{font-weight:800;color:var(--c);font-size:.95rem}
+.emb__cat{position:absolute;inset-inline-end:14px;bottom:12px;z-index:1;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(16,36,62,.18)}
+.emb__no{position:absolute;inset-inline-end:14px;top:12px;z-index:1;font-weight:800;font-size:.8rem;color:var(--c);background:rgba(255,255,255,.9);border-radius:999px;padding:2px 10px}
+.badge{position:absolute;top:12px;inset-inline-start:12px;z-index:1;display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:800;line-height:1;color:var(--c);background:rgba(255,255,255,.95);padding:6px 10px;border-radius:999px;box-shadow:var(--s1)}
+.badge .ic{width:14px;height:14px}
+.card__body{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px;gap:14px}
+.card__title{font-size:1.04rem;font-weight:800;line-height:1.7;flex:1}
+.meta{display:flex;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--line2)}
+.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;font-weight:800;color:var(--c);background:var(--tint)}
+.who{display:flex;flex-direction:column;line-height:1.4}.who strong{font-size:.9rem;color:var(--ink2)}.who time{font-size:.8rem;color:var(--muted)}
+.read{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border-radius:8px;font-weight:800;font-size:.9rem;text-decoration:none;color:var(--b7);background:var(--b05);border:1px solid #C7DFF1;transition:all var(--t) var(--ease)}
+.read::after{content:"";position:absolute;inset:0;z-index:2}
+.card:hover .read{background:var(--b5);color:#fff}
+.empty{text-align:center;padding:48px 20px;background:#fff;border:1px dashed #CBD6E2;border-radius:16px}
+.empty h3{font-weight:800}.empty p{color:var(--muted);margin-bottom:16px}
+mark{background:#FFF1B8;color:inherit;border-radius:3px}
+.footer{background:#fff;border-top:1px solid var(--line)}
+.footer__in{display:grid;gap:24px;padding-block:32px 20px}
+.fbrand{display:flex;gap:16px;align-items:flex-start}.flogos{display:flex;gap:8px;flex:none}.flogos img{width:44px;height:44px;object-fit:contain}
+.fbrand strong{display:block;font-weight:800;color:var(--b8)}.fbrand p{color:var(--muted);font-size:.92rem;max-width:560px}
+.fmeta{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.92rem;color:var(--ink2);font-weight:600}
+.fmeta li{display:flex;align-items:center;gap:8px}.fmeta li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--b5)}
+.fmeta a{color:var(--b6);font-weight:800;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.fab{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:48px;height:48px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;color:#fff;background:var(--b8);box-shadow:var(--s3);opacity:0;pointer-events:none;transform:translateY(12px);transition:all var(--t) var(--ease)}
+.fab.on{opacity:1;pointer-events:auto;transform:none}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity 500ms var(--ease),transform 500ms var(--ease)}.reveal.in{opacity:1;transform:none}
+.seg{display:flex;flex:none;min-height:46px;border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}
+.seg__b{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;padding:0;border:0;background:transparent;color:var(--ink2);font-weight:700;font-size:.92rem;cursor:pointer}
+.seg__b[aria-pressed="true"]{background:var(--b6);color:#fff}.seg__b span{display:none}
+.btn--sq{flex:none;width:44px;padding:0}.btn__t{display:none}
+.list{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--s1)}
+.row{--c:var(--b6);--tint:var(--b05)}.row+.row{border-top:1px solid var(--line2)}
+.row__a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"dot title go" ". meta go";column-gap:12px;row-gap:2px;align-items:start;min-height:64px;padding:14px 16px;color:inherit;text-decoration:none}
+.row__a:hover{background:var(--b05)}
+.row__dot{grid-area:dot;width:26px;height:26px;margin-top:2px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--c);display:grid;place-items:center}
+.row__dot img{width:18px;height:18px;object-fit:contain}
+.row__title{grid-area:title;font-weight:800;line-height:1.7}
+.row__meta{grid-area:meta;display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;font-size:.82rem;color:var(--muted)}
+.row__cat{font-weight:800;color:var(--c)}.row__by{font-weight:700;color:var(--ink2)}
+.row__go{grid-area:go;align-self:center;display:flex;color:var(--muted)}
+@media(min-width:480px){.btn--teams{width:auto;padding:0 14px}.btn--teams span{display:inline}}
+@media(min-width:640px){.container{padding-inline:24px}.grid{grid-template-columns:repeat(2,1fr);gap:20px}.toolbar{grid-template-columns:1fr auto;align-items:center}.select{flex:none;min-width:170px}.footer__in{grid-template-columns:1.6fr 1fr}}
+@media(min-width:860px){:root{--hh:72px}.hero{padding:36px 0 88px}.hero__in{grid-template-columns:1.4fr 1fr;align-items:center;gap:40px}.panel{flex-direction:column;align-items:stretch;padding:24px;gap:20px}.panel__logos{justify-content:center;gap:16px}.panel__logos img{width:56px;height:56px;border-radius:12px}.stats{border-top:1px solid rgba(255,255,255,.14);padding-top:18px}.stat dd{font-size:2rem}.chips{flex-wrap:wrap}.btn--sq{width:auto;padding:0 16px}.btn__t{display:inline}.seg__b{padding:0 14px}.seg__b span{display:inline}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr);gap:24px}.row__a{grid-template-columns:26px minmax(0,1fr) 150px 150px 120px 20px;grid-template-areas:"dot title cat by date go";align-items:center;column-gap:16px}.row__dot{margin-top:0}.row__meta{display:contents}.row__cat{grid-area:cat}.row__by{grid-area:by}.row__date{grid-area:date}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#library">تخطَّ إلى المنشورات</a>
+<header class="topbar" id="top">
+  <div class="container topbar__in">
+    <a class="brand" href="#top">
+      <span class="brand__logos"><img src="unrwa.png" alt="شعار الأونروا"><span class="brand__sep"></span><img src="tamkeen.png" alt="شعار مبادرة تمكين"></span>
+      <span class="brand__text"><strong>إضاءات</strong><small>تمكين · المواد الأساسية والممارسات اليومية</small></span>
+    </a>
+    <nav class="actions">
+      <a class="btn btn--teams" data-channel target="_blank" rel="noopener" aria-label="قناة Teams"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h7A2.5 2.5 0 0 1 16 6.5v7a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 4 13.5z"/><path d="M8 8h4M10 8v5"/><circle cx="18" cy="5.5" r="1.8"/></svg><span>قناة Teams</span></a>
+      <button class="btn btn--icon" type="button" data-top aria-label="العودة إلى الأعلى"><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <span class="deco d1"></span><span class="deco d2"></span>
+    <div class="container hero__in">
+      <div>
+        <p class="eyebrow">برنامج التعليم في الأونروا · مبادرة تمكين</p>
+        <h1>قناة إضاءات</h1>
+        <p class="lead">فهرس منشورات قناة إضاءات في فريق تمكين – المواد الأساسية والممارسات اليومية: حكايات صفية، وقضايا للنقاش، وتجارب ملهمة من الميدان.</p>
+        <div class="cta">
+          <a class="btn btn--primary btn--lg" href="#library">استكشف المنشورات</a>
+          <a class="btn btn--ghost btn--lg" data-channel target="_blank" rel="noopener">زيارة القناة</a>
+        </div>
+      </div>
+      <aside class="panel">
+        <div class="panel__logos"><img src="unrwa.png" alt="شعار الأونروا"><img src="tamkeen.png" alt="شعار مبادرة تمكين"></div>
+        <dl class="stats">
+          <div class="stat"><dt>منشورات</dt><dd data-stat="posts">0</dd></div>
+          <div class="stat"><dt>محاور</dt><dd data-stat="cats">0</dd></div>
+          <div class="stat"><dt>ناشرين</dt><dd data-stat="authors">0</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+  <section class="tw"><div class="container">
+    <div class="toolbar" role="search">
+      <div class="search">
+        <svg class="ic search__ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+        <label class="sr-only" for="q">ابحث في المنشورات</label>
+        <input id="q" type="search" placeholder="ابحث عن منشور أو ناشر أو تصنيف…" autocomplete="off">
+        <button class="clear" id="clearQ" type="button" aria-label="مسح" hidden><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="side">
+        <label class="select"><svg class="ic" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></svg>
+          <select id="sort" aria-label="الترتيب"><option value="new">الأحدث أولًا</option><option value="old">الأقدم أولًا</option></select></label>
+        <div class="seg" role="group" aria-label="طريقة العرض">
+          <button class="seg__b" type="button" data-view="cards" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"/></svg><span>بطاقات</span></button>
+          <button class="seg__b" type="button" data-view="list" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6h11M4 12h11M4 18h11M20 6h.01M20 12h.01M20 18h.01"/></svg><span>قائمة</span></button>
+        </div>
+        <button class="btn btn--soft btn--sq" id="reset" type="button" aria-label="إعادة الضبط"><svg class="ic" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg><span class="btn__t">إعادة الضبط</span></button>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="التصنيفات"></div>
+  </div></section>
+  <section class="library container" id="library" tabindex="-1">
+    <div class="head">
+      <div><h2>مكتبة المنشورات</h2><p class="muted">كل بطاقة تفتح المنشور الأصلي في قناة إضاءات على Microsoft Teams.</p></div>
+      <p class="count" id="count" role="status" aria-live="polite"></p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <ul class="list" id="list" hidden></ul>
+    <div class="empty" id="empty" hidden><h3>لا توجد منشورات مطابقة</h3><p>جرّب كلمات بحث أخرى أو اختر تصنيفًا مختلفًا.</p><button class="btn btn--primary" type="button" data-reset>عرض جميع المنشورات</button></div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer__in">
+    <div class="fbrand">
+      <div class="flogos"><img src="unrwa.png" alt="شعار الأونروا" loading="lazy"><img src="tamkeen.png" alt="شعار مبادرة تمكين" loading="lazy"></div>
+      <div><strong>قناة إضاءات</strong><p>إحدى قنوات فريق تمكين – المواد الأساسية والممارسات اليومية، مساحة لتبادل الحكايات الصفية والخبرات والقضايا التربوية بين المعلمين.</p></div>
+    </div>
+    <ul class="fmeta"><li>برنامج التعليم في الأونروا</li><li>مبادرة تمكين</li><li><a data-channel target="_blank" rel="noopener">قناة إضاءات على Microsoft Teams</a></li></ul>
+  </div>
+</footer>
+<button class="fab" type="button" data-top aria-label="العودة إلى الأعلى"><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script>
+const CHANNEL="https://teams.microsoft.com/l/channel/19%3A7336fffb103a4c54ad9826c665d07975%40thread.tacv2/3.%20%D8%A5%D8%B6%D8%A7%D8%A1%D8%A7%D8%AA?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&tenantId=c7928542-1e64-4821-a662-1e0653fc9009";
+const CATS={
+ "إعلانات":{icon:"announce",color:"#0072BC",tint:"#E5F1FA"},
+ "قضايا للنقاش":{icon:"discuss",color:"#004B87",tint:"#E3ECF5"},
+ "حكايات وتجارب":{icon:"story",color:"#1C8AD1",tint:"#E8F4FC"},
+ "سلسلة المعلم القيمي":{icon:"values",color:"#003A63",tint:"#E1E9F0"},
+ "المعلم":{icon:"teacher",color:"#4A7FA8",tint:"#EBF2F8"}
+};
+const POSTS=[
+{
+"title": "✨ موقف غيّر نظرتي.. ✨",
+"author": "Ola Shaltaf",
+"iso": "2026-12-06-1796549823835",
+"date": "6 ديسمبر 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1796549823835?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1796549823835&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "المايك معكم 🎤✨",
+"author": "Ola Shaltaf",
+"iso": "2026-11-15-1794730871819",
+"date": "15 نوفمبر 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1794730871819?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1794730871819&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "كيف نبني جسوراً متينة مع شركاء النجاح؟ (أولياء الأمور)",
+"author": "Ola Shaltaf",
+"iso": "2026-11-29-1795948951886",
+"date": "29 نوفمبر 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1795948951886?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1795948951886&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "مساحة لتبادل الخبرات | التعامل مع الطلبة المشاغبين 🍎",
+"author": "Ola Shaltaf",
+"iso": "2026-09-14-1789370997110",
+"date": "14 سبتمبر 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1789370997110?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1789370997110&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "✨ خلف كل معلم مُلهِم... زميل ترك بصمة! ✨",
+"author": "Ola Shaltaf",
+"iso": "2026-09-06-1788679442613",
+"date": "6 سبتمبر 2026",
+"cat": "المعلم",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1788679442613?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1788679442613&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "العصا السحرية",
+"author": "Said Alleddawi",
+"iso": "2026-10-18-1792305462798",
+"date": "18 أكتوبر 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1792305462798?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1792305462798&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "سلسلة المعلم القيمي: حِكمة الأمس.. ممارسة اليوم – الحلقة الخامسة",
+"author": "Salah Abu Matar",
+"iso": "2026-11-02-1793605054387",
+"date": "2 نوفمبر 2026",
+"cat": "سلسلة المعلم القيمي",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1793605054387?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1793605054387&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "العملة المفقودة",
+"author": "Said Alleddawi",
+"iso": "2026-09-27-1790500010536",
+"date": "27 سبتمبر 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1790500010536?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1790500010536&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "شاركونا الرأي ☕️ | هل الوسيلة التعليمية تخدم الطالب... أم تستعرض مهارات المعلم؟",
+"author": "Ola Shaltaf",
+"iso": "2026-08-31-1788162679890",
+"date": "31 أغسطس 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1788162679890?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1788162679890&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "سلسلة المعلم القيمي – الحلقة الرابعة: الدمغة",
+"author": "Salah Abu Matar",
+"iso": "2026-08-23-1787467980316",
+"date": "23 أغسطس 2026",
+"cat": "سلسلة المعلم القيمي",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1787467980316?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1787467980316&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "🚀 التعلم بالخطأ أم بالتدبر: ما الطريق الأضمن لفهم الأمور؟",
+"author": "Ola Shaltaf",
+"iso": "2026-08-22-1787392521902",
+"date": "22 أغسطس 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1787392521902?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1787392521902&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "شركاء في التربية: قصص نجاحكم في غرس ثقافة النظافة بين طلابنا وطالباتنا",
+"author": "Ola Shaltaf",
+"iso": "2026-07-12-1783836721946",
+"date": "12 يوليو 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1783836721946?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1783836721946&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "موضوع للنقاش مقدم من المعلمة (عبير أبو سنينة): النظام المدرسي",
+"author": "Ola Shaltaf",
+"iso": "2026-09-22-1790097249724",
+"date": "22 سبتمبر 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1790097249724?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1790097249724&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "لا للتعليم..!",
+"author": "Said Alleddawi",
+"iso": "2026-07-23-1784808433392",
+"date": "23 يوليو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1784808433392?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1784808433392&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "الهروب إلى المدرسة !",
+"author": "Said Alleddawi",
+"iso": "2026-08-02-1785685930497",
+"date": "2 أغسطس 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1785685930497?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1785685930497&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "التأخر عن الحياة !!!",
+"author": "Said Alleddawi",
+"iso": "2026-08-12-1786527813036",
+"date": "12 أغسطس 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1786527813036?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1786527813036&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "المعلم الطاووس !!!",
+"author": "Said Alleddawi",
+"iso": "2026-07-16-1784203135938",
+"date": "16 يوليو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1784203135938?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1784203135938&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "اختلاف الزاوية ... لا يعني اختلاف الحقيقة",
+"author": "Ola Shaltaf",
+"iso": "2026-07-19-1784438771703",
+"date": "19 يوليو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1784438771703?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1784438771703&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "قصص تروى،، بالريشة والأقلام 🎨✨",
+"author": "Ola Shaltaf",
+"iso": "2026-07-27-1785145328877",
+"date": "27 يوليو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1785145328877?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1785145328877&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "الواجب البيتي: مع أم ضد؟ ولماذا؟ 🤔",
+"author": "Ola Shaltaf",
+"iso": "2026-07-05-1783229999724",
+"date": "5 يوليو 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1783229999724?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1783229999724&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "سلسلة المعلم القيمي: حِكمة الأمس.. ممارسة اليوم – إلهام من قصص أيسوب",
+"author": "Salah Abu Matar",
+"iso": "2026-07-15-1784114252605",
+"date": "15 يوليو 2026",
+"cat": "سلسلة المعلم القيمي",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1784114252605?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1784114252605&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "الحب المستحيل !!!!",
+"author": "Said Alleddawi",
+"iso": "2026-07-08-1783529218385",
+"date": "8 يوليو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1783529218385?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1783529218385&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "أكثر \"الخرافات التربوية\" التي طرقت مسمعي",
+"author": "Said Alleddawi",
+"iso": "2026-06-20-1781956191772",
+"date": "20 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1781956191772?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1781956191772&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "🔥 التحدي الأكبر: كيف نحوّل 40 دقيقة إلى حصة لا تُنسى؟",
+"author": "Alaa Al Sharif",
+"iso": "2026-07-03-1783029676623",
+"date": "3 يوليو 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1783029676623?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1783029676623&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "استراتيجية الفخ",
+"author": "Said Alleddawi",
+"iso": "2026-06-28-1782638546609",
+"date": "28 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1782638546609?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1782638546609&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "\"دينمو المدرسة\".. لقبٌ يُشعل المسؤولية 🏫✨",
+"author": "Alaa Al Sharif",
+"iso": "2026-06-26-1782432251325",
+"date": "26 يونيو 2026",
+"cat": "المعلم",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1782432251325?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1782432251325&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "الهوى غلّاب",
+"author": "Aysheh Ibrahim",
+"iso": "2026-06-29-1782733067079",
+"date": "29 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1782733067079?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1782733067079&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "كرسي الاعتراف 🪑 – لنحوّل التعلم من خلال اللعب إلى ممارسة حقيقية",
+"author": "Said Alleddawi",
+"iso": "2026-06-22-1782148140597",
+"date": "22 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1782148140597?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1782148140597&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "طاسة الرعبة!! 🫣",
+"author": "Aysheh Ibrahim",
+"iso": "2026-06-21-1782048841960",
+"date": "21 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1782048841960?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1782048841960&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "طلابنا… حكايات من الداخل",
+"author": "Ola Shaltaf",
+"iso": "2026-06-24-1782281173224",
+"date": "24 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1782281173224?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1782281173224&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "سلسلة المعلم القيمي: حِكمة الأمس.. ممارسة اليوم – إلهام من قصص أيسوب (30 يونيو)",
+"author": "Salah Abu Matar",
+"iso": "2026-06-30-1782804682126",
+"date": "30 يونيو 2026",
+"cat": "سلسلة المعلم القيمي",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1782804682126?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1782804682126&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "المرء بأصغريه",
+"author": "ALFAYYOUMI, Bushra",
+"iso": "2026-06-17-1781697232109",
+"date": "17 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1781697232109?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1781697232109&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "فيض",
+"author": "ALFAYYOUMI, Bushra",
+"iso": "2026-06-18-1781796046871",
+"date": "18 يونيو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1781796046871?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1781796046871&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "انتظرونا .. stay tuned",
+"author": "Ola Shaltaf",
+"iso": "2026-04-26-1777188125519",
+"date": "26 أبريل 2026",
+"cat": "إعلانات",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1777188125519?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1777188125519&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "صندوق أدوات الممارسات اليومية",
+"author": "Ola Shaltaf",
+"iso": "2026-05-03-1777788464717",
+"date": "3 مايو 2026",
+"cat": "إعلانات",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1777788464717?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1777788464717&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "خبرتك وممارساتك إلهام لغيرك: شاركنا سحر الذكاء الاصطناعي في صفك! 🪄",
+"author": "Ola Shaltaf",
+"iso": "2026-06-15-1781511238741",
+"date": "15 يونيو 2026",
+"cat": "إعلانات",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1781511238741?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1781511238741&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "سلسلة المعلم القيمي: حِكمة الأمس.. ممارسة اليوم – مستوحاة من قصص أيسوب",
+"author": "Salah Abu Matar",
+"iso": "2026-06-18-1781776727445",
+"date": "18 يونيو 2026",
+"cat": "سلسلة المعلم القيمي",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1781776727445?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1781776727445&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "المنهاج الذي لا تكتبه الأقلام.. بل تكتبه الأفعال!",
+"author": "Ola Shaltaf",
+"iso": "2026-05-24-1779597992136",
+"date": "24 مايو 2026",
+"cat": "المعلم",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1779597992136?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1779597992136&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "هل نعلّم اللغة الإنجليزية .. أم ندرّب الطلبة على استخدامها؟",
+"author": "Tahani Al Saadi",
+"iso": "2026-05-12-1778564892313",
+"date": "12 مايو 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1778564892313?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1778564892313&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "اللغة هوية",
+"author": "ALFAYYOUMI, Bushra",
+"iso": "2026-05-05-1777960537357",
+"date": "5 مايو 2026",
+"cat": "حكايات وتجارب",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1777960537357?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1777960537357&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "🌞 العطلة الصيفية... هل هي وقتٌ للاستراحة فقط، أم يمكن أن تكون جزءاً من التعلم؟",
+"author": "Intisar Mustafa",
+"iso": "2026-06-10-1781093064439",
+"date": "10 يونيو 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1781093064439?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1781093064439&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "وتر 1: هل المعلم هو العامل الرئيسي في رفع تحصيل الطلبة؟",
+"author": "Nazem Abu Shawish",
+"iso": "2026-06-16-1781610223648",
+"date": "16 يونيو 2026",
+"cat": "قضايا للنقاش",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1781610223648?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1781610223648&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+},
+{
+"title": "لحظة فخر ☘️",
+"author": "Ola Shaltaf",
+"iso": "2026-06-07-1780819905442",
+"date": "7 يونيو 2026",
+"cat": "المعلم",
+"link": "https://teams.microsoft.com/l/message/19:7336fffb103a4c54ad9826c665d07975@thread.tacv2/1780819905442?groupId=3fb9cda1-b569-4a4e-80ee-dee38dc76180&parentMessageId=1780819905442&tenantId=c7928542-1e64-4821-a662-1e0653fc9009"
+}
+];
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+$$('img[src$=".png"]').forEach(i=>i.onerror=()=>i.style.display="none");
+const IC={all:'<path d="M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"/>',
+announce:'<path d="M4 10v4a1 1 0 0 0 1 1h2l5 4V5L7 9H5a1 1 0 0 0-1 1z"/><path d="M16 9a3 3 0 0 1 0 6M18.5 6.5a7 7 0 0 1 0 11"/>',
+discuss:'<path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h8A2.5 2.5 0 0 1 17 6.5v5a2.5 2.5 0 0 1-2.5 2.5H9l-4 3v-3.2A2.5 2.5 0 0 1 4 11.5z"/>',
+story:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/>',
+values:'<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>',
+teacher:'<circle cx="12" cy="7.5" r="3.5"/><path d="M5 20c.6-3.6 3.4-6 7-6s6.4 2.4 7 6"/>'};
+const icon=k=>`<svg class="ic" viewBox="0 0 24 24">${IC[k]||""}</svg>`;
+const arrow='<svg class="ic" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[إأآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/\s+/g," ").trim();
+const ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const lbl=n=>n==1?"منشور واحد":n==2?"منشوران":(n>=3&&n<=10)?`${ar(n)} منشورات`:`${ar(n)} منشورًا`;
+function hl(t,q){if(!q)return esc(t);let s="",m=[];for(let i=0;i<t.length;i++){for(const ch of (t[i]===" "?" ":norm(t[i]))){s+=ch;m.push(i)}}const nq=norm(q),a=s.indexOf(nq);if(a<0||!nq)return esc(t);const st=m[a],en=m[a+nq.length-1]+1;return esc(t.slice(0,st))+"<mark>"+esc(t.slice(st,en))+"</mark>"+esc(t.slice(en))}
+/* رقم ثابت لكل منشور حسب الأقدمية */
+[...POSTS].sort((a,b)=>a.iso.localeCompare(b.iso)).forEach((p,i)=>p.n=i+1);
+const S={cat:"all",q:"",sort:"new",view:"cards"};const VK="edaat-view";
+$$("[data-channel]").forEach(a=>a.href=CHANNEL);
+const SV={posts:POSTS.length,cats:new Set(POSTS.map(p=>p.cat)).size,authors:new Set(POSTS.map(p=>p.author)).size};
+$$("[data-stat]").forEach(el=>{const T=SV[el.dataset.stat];if(RM){el.textContent=ar(T);return}const t0=performance.now();const f=n=>{const k=Math.min(1,(n-t0)/900);el.textContent=ar(Math.round(T*(1-Math.pow(1-k,3))));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+const chips=$("#chips");
+function chip(key,label,ic,c,count){const b=document.createElement("button");b.type="button";b.className="chip";b.dataset.cat=key;b.setAttribute("aria-pressed",S.cat===key);if(c){b.style.setProperty("--c",c.color);b.style.setProperty("--tint",c.tint)}b.innerHTML=`<span class="chip__ic">${icon(ic)}</span><span>${esc(label)}</span><span class="chip__n">${ar(count)}</span>`;b.onclick=()=>{S.cat=key;sync();render()};chips.appendChild(b)}
+chip("all","الكل","all",null,POSTS.length);
+Object.keys(CATS).filter(k=>POSTS.some(p=>p.cat===k)).forEach(k=>chip(k,k,CATS[k].icon,CATS[k],POSTS.filter(p=>p.cat===k).length));
+const sync=()=>$$(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.cat===S.cat));
+const ANG=[135,160,200,225,110,250];
+function emblem(p,c){const v=p.n%4,ang=ANG[p.n%ANG.length],rot=(p.n*37)%360;
+return `<div class="emb p${v}" style="--ang:${ang}deg;--rot:${rot}deg" aria-hidden="true"><span class="badge">${icon(c.icon)}${esc(p.cat)}</span><span class="emb__no">#${ar(p.n)}</span><span class="emb__ring"><img src="tamkeen.png" alt="" onerror="this.outerHTML='<span class=fb>تمكين</span>'"></span><span class="emb__cat">${icon(c.icon)}</span></div>`}
+function card(p){const c=CATS[p.cat];return `<article class="card reveal" style="--c:${c.color};--tint:${c.tint}">${emblem(p,c)}
+<div class="card__body"><h3 class="card__title">${hl(p.title,S.q)}</h3>
+<div class="meta"><span class="avatar">${esc(p.author[0])}</span><span class="who"><strong>${hl(p.author,S.q)}</strong><time>${esc(p.date)}</time></span></div>
+<a class="read" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="قراءة المنشور: ${esc(p.title)}">قراءة المنشور ${arrow}</a></div></article>`}
+function row(p){const c=CATS[p.cat];return `<li class="row" style="--c:${c.color};--tint:${c.tint}"><a class="row__a" href="${esc(p.link)}" target="_blank" rel="noopener"><span class="row__dot"><img src="tamkeen.png" alt=""></span><span class="row__title">${hl(p.title,S.q)}</span><span class="row__meta"><span class="row__cat">${esc(p.cat)}</span><span class="row__by">${hl(p.author,S.q)}</span><span class="row__date">${esc(p.date)}</span></span><span class="row__go">${arrow}</span></a></li>`}
+let io=(!RM&&"IntersectionObserver" in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08}):null;
+const reveal=()=>$$(".reveal:not(.in)").forEach((el,i)=>{if(!io)return el.classList.add("in");el.style.transitionDelay=(i%3)*70+"ms";io.observe(el)});
+function render(){const nq=norm(S.q);
+const L=POSTS.filter(p=>S.cat==="all"||p.cat===S.cat).filter(p=>!nq||norm([p.title,p.author,p.cat].join(" ")).includes(nq)).sort((a,b)=>S.sort==="new"?b.iso.localeCompare(a.iso):a.iso.localeCompare(b.iso));
+const lv=S.view==="list";$("#grid").hidden=lv;$("#list").hidden=!lv;
+$("#grid").innerHTML=lv?"":L.map(card).join("");$("#list").innerHTML=lv?L.map(row).join(""):"";$("#empty").hidden=L.length>0;
+const F=!!(S.q||S.cat!=="all");
+$("#count").textContent=F?(L.length?`${lbl(L.length)} من أصل ${ar(POSTS.length)}`:"لا توجد نتائج"):lbl(POSTS.length);reveal()}
+const q=$("#q"),cq=$("#clearQ");let tid;
+q.oninput=()=>{clearTimeout(tid);cq.hidden=!q.value;tid=setTimeout(()=>{S.q=q.value.trim();render()},120)};
+cq.onclick=()=>{q.value="";cq.hidden=true;S.q="";render();q.focus()};
+$("#sort").onchange=e=>{S.sort=e.target.value;render()};
+const reset=()=>{S.cat="all";S.q="";S.sort="new";q.value="";cq.hidden=true;$("#sort").value="new";sync();render()};
+$("#reset").onclick=reset;$$("[data-reset]").forEach(b=>b.onclick=reset);
+const tb=$(".topbar"),fab=$(".fab");
+addEventListener("scroll",()=>{tb.classList.toggle("is-scrolled",scrollY>8);fab.classList.toggle("on",scrollY>600)},{passive:true});
+$$("[data-top]").forEach(b=>b.onclick=()=>scrollTo({top:0,behavior:RM?"auto":"smooth"}));
+function setView(v,save){S.view=v;$$(".seg__b").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===v));if(save){try{localStorage.setItem(VK,v)}catch(e){}}}
+$$(".seg__b").forEach(b=>b.onclick=()=>{if(b.dataset.view===S.view)return;setView(b.dataset.view,true);render()});
+try{const v=localStorage.getItem(VK);if(v==="list"||v==="cards")setView(v,false)}catch(e){}
+render();
+})();
+</script>
+</body>
+</html>
